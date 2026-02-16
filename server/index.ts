@@ -1,9 +1,11 @@
 import 'dotenv/config';
-import express, { Request, Response, NextFunction, Express } from 'express';
+//import express, { Request, Response, NextFunction, Express } from 'express';
+import express from 'express';
 import cors from 'cors';
 import dogRoutes from './routes/dogRoutes';
+import app from './app';
 
-const app: Express = express();
+//const app: Express = express();
 const PORT = process.env.PORT || 5000;
 
 // Middleware
